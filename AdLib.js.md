@@ -1,6 +1,8 @@
 # AdLib.js
 
-AdLib.js is a JavaScript library that copies normally bulky functions to shorthand. It uses a constructor with a unique name to prevent intervention with other functions on pages.
+> This page is incomplete. It is missing information.
+
+AdLib.js is a JavaScript library that copies normally bulky functions to shorthand. It uses a constructor with a unique name to prevent intervention with other functions on pages. All contributors get their names permanently added to the code, in the version you edit and all subsequent editions.
 
 ***
 
