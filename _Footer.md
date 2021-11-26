@@ -1,1 +1,3 @@
-This is a test of a non-collaborator editing a wiki page.
+Thanks for reading!
+
+@AdamRaichu
