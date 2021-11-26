@@ -8,7 +8,9 @@ This repository is only used for a couple things right now.
 * Storing fonts
 * Hosting [AdLib.js](https://github.com/AdamRaichu/code/tree/main/adlib)
 
-However, this repository does have a reputation system. Doing different actions increases a user's reputation. The more reputation you earn, the more actions available to you.
+## Reputation
+
+However, although this repository doesn't have much traffic, it does have a reputation system. Doing different actions increases a user's reputation. The more reputation you earn, the more actions available to you. You can see each user's reputation and rank at [rep.md](https://github.com/AdamRaichu/code/blob/main/rep.md).
 
 ### Fix Grammatical Error: +1 rep
 
