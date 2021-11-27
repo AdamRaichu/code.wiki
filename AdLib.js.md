@@ -32,6 +32,7 @@ AdLib currently has the following functions available to users:
 * [`local.array.get()`](#local-functions)
 * [`edit()`](#edit-function)
 * [`id()`](#id-function)
+* [`class()`](#class-function)
 
 It also has the following functions used in self-maintenance:
 
