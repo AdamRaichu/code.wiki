@@ -46,6 +46,6 @@ This function lists information about the library in the console using `console.
 `this.authors`, `this.version`, `this.lastUpdated`, and available functions.
 
 ### Help Function
-The help function requires one argument. `help(helpWithWhat)`
+The help function doesn't require arguments. `help()`
 
-This function gives details on a function in the console using `console.log`. It uses an `else if` conditional to find a match. If it finds a match it logs details on the function. If it is blank (`undefined`) it gives information on the `help()` command. If no matches are found (`else`) it logs the following message: `The syntax you used wasn't recognized by AR.help(). Run AR.help("help") for more information.`
+This function redirects the user to this wiki page.
