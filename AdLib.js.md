@@ -28,8 +28,8 @@ AdLib currently has the following functions available to users:
 
 * [`about()`](#about-function)
 * [`help()`](#help-function)
-* [`local.array.store()`](#local-functions)
-* [`local.array.get()`](#local-functions)
+* [`localStorage.setVar()`](#local-functions)
+* [`localStorage.getVar()`](#local-functions)
 * [`edit()`](#edit-function)
 * [`id()`](#id-function)
 * [`class()`](#class-function)
