@@ -18,25 +18,27 @@ The following values are stored as a default in the constructor.
 
 * `this.version`: a string containing the current version (complete; e.g. "1.3.0")
 
+* `this.versionSplit`: an array with the different values of each aspect of `this.version` (equal to `this.version.split(".")`)
+
 * `this.lastUpdated`: a string containing the date (MM/DD/YY) this specific version of the library was last updated/changed.
 
-* `this.local`: an object containing functions. See [Local Functions](#local-functions) for more information.
 
 ## Functions
 
 AdLib currently has the following functions available to users: 
 
-* [`about()`](#about-function)
-* [`help()`](#help-function)
-* [`localStorage.setVar()`](#local-functions)
-* [`localStorage.getVar()`](#local-functions)
-* [`edit()`](#edit-function)
-* [`id()`](#id-function)
-* [`class()`](#class-function)
+* [`about`](#about-function)
+* [`help`](#help-function)
+* [`id`](#id-function)
+* [`class`](#class-function)
+* [`Storage.setVar`](#storage-functions)
+* [`Storage.getVar`](#storage-functions)
+* [`randBetween`](#randBetween-function)
+* [`CanvasRenderingContext2D.drawGrid`](#canvas-functions)
 
 It also has the following functions used in self-maintenance:
 
-* [`onLoad()`](#onload-function)
+* [`onLoad`](#onload-function)
 
 
 ### About Function
@@ -49,3 +51,11 @@ This function lists information about the library in the console using `console.
 The help function doesn't require arguments. `help()`
 
 This function redirects the user to this wiki page.
+
+### Id Function
+The id function accepts one argument. `id(elementId)`
+
+This function is identical to `document.getElementById()`, just under a shorter name.
+
+### Class Function
+The class function accepts one argument. 
